@@ -1,0 +1,88 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  height: 100vh; /* Memastikan body mengisi seluruh layar */
+  background-image: url("https://dl.dir.freefiremobile.com/common/web_event/official2.ff.garena.all/20252/c4de6b836b089c397a02bfa1dc6c9b5d.jpg");
+  background-size: cover;
+  background-position: center 10%;
+  background-repeat: no-repeat;
+  background-color: #000; /* Menambahkan warna latar belakang untuk menghindari ruang kosong */
+  position: relative; /* Agar elemen pseudo bisa ditempatkan dengan benar */
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5); /* Warna hitam dengan opasitas 50% */
+  pointer-events: none; /* Agar overlay tidak mengganggu interaksi dengan elemen lain */
+}
+
+.nav-shop-icon,
+.nav-global-icon,
+.menu-icon {
+  margin-right: 8px; /* Menambah jarak di kanan */
+  margin-left: 8px; /* Menambah jarak di kiri */
+}
+
+.llg {
+  margin-left: 22px;
+  margin-right: 22px;
+  font-family: "GFF Latin", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+/* .llg:hover {
+  color: #ffffff;
+} */
+
+.btn-order {
+  width: 150px;
+  background-color: #ffba00;
+  color: #000;
+  font-family: "GFF Latin", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  height: 38px;
+  margin-right: 15px;
+  border: none;
+  border-radius: 10px;
+}
+
+.contentff {
+  text-align: center; /* Menjaga gambar dan tombol tetap di tengah */
+  z-index: 1;
+}
+
+.btn-cti {
+  background-color: #ffba00; /* Menambahkan warna latar belakang untuk tombol */
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  z-index: 1;
+  font-weight: 500;
+  font-family: "GFF Latin", sans-serif;
+  color: #000;
+}
+
+.navbar {
+  position: fixed; /* Menetapkan navbar agar tetap berada di posisi tetap */
+  top: 0; /* Menempatkan navbar di bagian atas halaman */
+  left: 0; /* Agar navbar terpasang di sisi kiri */
+  width: 100%; /* Agar navbar mengisi seluruh lebar layar */
+  z-index: 1000; /* Menjamin navbar berada di lapisan atas, lebih tinggi dari elemen lainnya */
+}
